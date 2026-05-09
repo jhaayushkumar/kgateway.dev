@@ -58,7 +58,7 @@ flowchart LR
 
 ```
 
-## Prequisites
+## Prerequisites
 Before setting up the integration between kgateway, Istio Ambient Mesh, and Kyverno, ensure that your local or lab environment includes the following tools and configurations:
 * [Docker](https://docs.docker.com/get-docker/)
 * [kind (Kubernetes in Docker)](https://kind.sigs.k8s.io/docs/user/quick-start/)
@@ -79,10 +79,10 @@ This separation lets platform teams choose when L7 processing is necessary, redu
 
 ## kgateway's integration with Ambient Mesh
 kgateway integrates to Ambient Mesh for managing our workloads through Layer 4 and Layer 7 network policies. But the thing that sets its apart from other Gateway solutions is that, kgateway is the first project that can be used as a pluggable waypoint for Istio. 
-kgateway has been built on same Envoy engine that Istio’s waypoint implementation uses, which has certain features including Istio API Compatability, Shared Observability, Faster Adoption of Security Featrues and Unified Configurational Model with Ambient Mesh.
+kgateway has been built on same Envoy engine that Istio’s waypoint implementation uses, which has certain features including Istio API Compatibility, Shared Observability, Faster Adoption of Security Features and Unified Configurational Model with Ambient Mesh.
 
 ## Prepare your kgateway environment
-Before integrating kagteway with Istio Ambient, ensure we have: 
+Before integrating kgateway with Istio Ambient, ensure we have: 
 1. Follow the [Get started guide](https://kgateway.dev/docs/envoy/latest/quickstart/) to install kgateway in a kind cluster
 2. Follow the [Sample app guide](https://kgateway.dev/docs/envoy/latest/install/sample-app/) to create a gateway proxy with an HTTP listener and deploy the httpbin sample app.
 3. Set up an ambient mesh in your cluster to secure service-to-service communication with mutual TLS by following the [ambientmesh.io](https://ambientmesh.io/docs/quickstart/) quickstart documentation.
@@ -428,7 +428,7 @@ It's always a good idea to go through the project and interract with the communi
 
 For me, **the value that the project have been adding to the entire landscape matters the most**. kgateway attracted my attention with its contributions, which made me to go through the documentation and even make a [YouTube Video](https://www.youtube.com/watch?v=RWQbUvVBUTI), explaining about Architecture of kgateway's Control Plane & Data Plane components, and Project's Deployment Patterns, before the mentorship was even announced!
 
-For collaborating with the community Members, I tied attending Community Meetings and even organized a [Podcast](https://www.youtube.com/watch?v=raWq9Q0Pmws) with my Mentor **Lin Sun** on my [YouTube channel](https://www.youtube.com/@AryanParashar_) on the ocassion of kagteway getting accepted as a CNCF Sandbox Project, where I tried understanding about the kgateway community's future goals, its capabilities which sets it apart from other gateway projects and get to know about the experiences of the kgateway's community members who have have been leading and contributing to the entire Kubernetes Project!
+For collaborating with the community Members, I tied attending Community Meetings and even organized a [Podcast](https://www.youtube.com/watch?v=raWq9Q0Pmws) with my Mentor **Lin Sun** on my [YouTube channel](https://www.youtube.com/@AryanParashar_) on the occasion of kgateway getting accepted as a CNCF Sandbox Project, where I tried understanding about the kgateway community's future goals, its capabilities which sets it apart from other gateway projects and get to know about the experiences of the kgateway's community members who have have been leading and contributing to the entire Kubernetes Project!
 
 These community collaborations and experiences attracted my attention to feel that working closely and contributing to this Project can really increase my experience and then LFX Mentorship came up as the best opportunity for me to get myself involved deeply within the Project and it's capabilities!
 
@@ -443,9 +443,9 @@ Working on a Mentorship Project can be really exciting that has been bound to th
 
 ### My Contributions made during Mentoship
 During this mentorship, I had the opportunity to work across several areas of the kgateway ecosystem, contributing through hands-on development, documentation improvements, and technical deep dives including: 
-1. Documnetation for ServiceEntries management with kgateway and Istio.
+1. Documentation for ServiceEntries management with kgateway and Istio.
 2. Fixing Bugs in **exAuth** Policies of kgateway.
-3. Opening Issues related to Docuemntation improvements like **Traffic Management with gRPC services, GAMMA Integration, exAuth, etc**.
+3. Opening Issues related to Documentation improvements like **Traffic Management with gRPC services, GAMMA Integration, exAuth, etc**.
 4. Contributed to kgateway's latest version **v2.1** Release Blog.
 5. Building Security integration of kgateway with Istio and Kyverno for its exAuth and CEL based Authz testing policies.
 6. Running Demo for Security integration of kgateway with Istio & Kyverno.
@@ -460,5 +460,5 @@ Most importantly, this mentorship strengthened my confidence as an engineer. Thr
 The experience I gained around Gateway API, Envoy, kgateway, agentgateway, Argo Rollouts and Istio Ambient Mesh will continue to influence my career for years to come. But beyond the technical depth, the mentorship taught me the value of community, communication, and consistency.
 This mentorship has been one of the most meaningful steps in my cloud-native journey. Working closely with the kgateway community gave me the opportunity to contribute to real features, solve practical problems, and understand how modern API gateways are evolving around security, governance, and interoperability. From improving documentation and debugging exAuth policies to helping with the v2.1 release, building security demos, and integrating Argo Rollouts with agentgateway. I am deeply grateful to my mentors, the kgateway community, and the CNCF for trusting me with this opportunity and for helping me grow as an open-source contributor.
 
-This is not the end — just the beginning. I will be continuing my regular contributions, sharing what I’ve learned with the community, and helping the **kgateway** Project evolve as it grows. The journey has been inspiring, and I’m really excited to keep building, collaborating, and contributing to the future of **kgateway, aganetgateway** and all cloud-native technologies.
+This is not the end — just the beginning. I will be continuing my regular contributions, sharing what I’ve learned with the community, and helping the **kgateway** Project evolve as it grows. The journey has been inspiring, and I’m really excited to keep building, collaborating, and contributing to the future of **kgateway, agentgateway** and all cloud-native technologies.
 
